@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+  </head>
+  <body>
+    <img class="imgBackground" src="img/bg.png" alt="background" />
+    <div class="container">
+      <form id="search">
+        <i id="locationIcon" class="fa-solid fa-location-dot"></i>
+        <input
+          type="text"
+          name="cityName"
+          id="cityName"
+          placeholder="Buscar cidade..."
+          required
+        />
+
+        <button type="submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </form>
+
+      <div id="weather">
+        <span id="erroPesquisa"></span>
+        <h1 id="title">Olá!</h1>
+
+        <div id="infos">
+          <div id="temp">
+            <img id="tempIcon" alt="" />
+            <div>
+              <p id="tempValue">0,0 <sup>C°</sup></p>
+              <p id="tempDescription">........</p>
+            </div>
+          </div>
+
+          <div id="otherInfos">
+            <div class="info">
+              <i id="tempMaxIcon" class="fa-solid fa-temperature-high"></i>
+              <div>
+                <h2>Temp, Max</h2>
+                <p id="tempMax">0,0 <sup>C°</sup></p>
+              </div>
+            </div>
+            <div class="info">
+              <i id="tempMinIcon" class="fa-solid fa-temperature-low"></i>
+              <div>
+                <h2>Temp, Min</h2>
+                <p id="tempMin">0,0 <sup>C°</sup></p>
+              </div>
+            </div>
+            <div class="info">
+              <i id="humidityIcon" class="fa-solid fa-droplet"></i>
+              <div>
+                <h2>Humidade</h2>
+                <p id="humidity">0%</p>
+              </div>
+            </div>
+            <div class="info">
+              <i id="windIcon" class="fa-solid fa-wind"></i>
+              <div>
+                <h2>Vento</h2>
+                <p id="wind">0 km/h</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="alert"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
